@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tahasaleemsheikh.privatediary",
+        "sha256_cert_fingerprints": ["26:CC:21:56:9D:6B:01:B8:1D:85:D5:BA:98:BE:9E:90:DB:B4:68:24:33:9B:67:76:33:C8:5F:B8:0F:F6:93:08"]
+      }
+    }]
+
